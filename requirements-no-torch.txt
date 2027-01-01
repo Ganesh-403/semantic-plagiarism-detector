@@ -54,7 +54,7 @@ striprtf>=0.0.20
 tenacity>=8.2.3
 thefuzz>=0.22.1
 uvicorn>=0.27.0
-zxcvbn>=4.4.28
+zxcvbn>=4.5.0
 
 defusedxml>=0.7.1
 
